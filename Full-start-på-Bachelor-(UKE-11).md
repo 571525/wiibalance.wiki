@@ -4,4 +4,6 @@ Torsdagen fikk vi gjort om prosjektet til Maven som definerer alt vi trenger i f
 
 Vi har laget et gantt skjema som viser hvordan vi ser for oss tiden fremover mot semesterslutt.
 
-![GANTT](https://gyazo.com/4960fd4ef296575fd3a2495ac1790aaf)
+[https://imgur.com/a/K4HoHxu](GANTT)
+
+![GANTT](https://imgur.com/a/K4HoHxu)
