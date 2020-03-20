@@ -4,3 +4,4 @@ Denne uken har vi fått implementert logikken bak utregning, vi har blitt enig m
 
 Ellers er vi ambisiøse og vil koble mye sammen neste uke. Målet er å koble alt sammen neste uke slik at vi kan starte å legge til eventuelle features, embedded database, m.m. 
 
+Corona-tiltakene stopper oss ikke, vi kommuniserer over nettet og har ingen distraksjoner til å holde oss vekk fra å jobbe. 
