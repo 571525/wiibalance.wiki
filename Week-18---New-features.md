@@ -1,0 +1,2 @@
+This week has had a focus on UI design, which has been interesting. We added color to the UI and tried to make it look a little bit prettier than before, but we must admit that our strengths are backend developement and not UI design. 
+We also continued adding to the app with the ability to execute multiple tests and export them into one single CSV file. This proved a good addition and improved the application. 
